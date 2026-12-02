@@ -1,0 +1,13 @@
+parent(ramesh, suresh).
+parent(ramesh, vikram).
+parent(suresh, arjun).
+parent(vikram, rohan).
+
+male(ramesh).
+male(suresh).
+male(vikram).
+male(arjun).
+male(rohan).
+
+father(F, C) :- parent(F, C), male(F).
+grandparent(GP, GC) :- parent(GP, P), parent(P, GC).
